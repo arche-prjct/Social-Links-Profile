@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    :root{
+      --clr-green: hsl(75, 94%, 57%);
+      --clr-white: hsl(0, 0%, 100%);
+      --clr-blue: hsl(228, 45%, 44%);
+      --clr-grey700: hsl(0, 0%, 20%);
+      --clr-grey800: hsl(0, 0%, 12%);
+      --clr-grey900: hsl(0, 0%, 8%);
+    }
+    .attribution { font-size: clamp(0.625rem, 0.603rem + 0.094vw, 0.6875rem); text-align: center; }
+    .attribution a { color: var(--clr-blue); }
+
+    body {
+      background-color: var(--clr-grey900);
+      font-family: 'Outfit', sans-serif;
+      color: var(--clr-white);
+    }
+    .container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+    .box{
+      background-color: var(--clr-grey800);
+      border-radius: 1rem;
+      padding-inline: 0.5rem;
+      box-sizing: border-box;
+      width: 18.75rem;
+    }
+    .profile-img{
+      display: block;
+      width: 5rem;
+      border-radius: 50%;
+      margin-inline: auto;
+      margin-block: 1rem;
+    }
+    .name{
+      font-size: clamp(1.5rem, 1.438rem + 0.313vw, 1.75rem);
+      font-weight: 400;
+      margin-block-end: 0.25rem;
+    }
+    .address{
+      font-size: clamp(0.875rem, 0.844rem + 0.156vw, 1rem);
+      color: var(--clr-green);
+      margin-block-end: 2rem;
+    }
+    .bio{
+      font-size: clamp(0.813rem, 0.791rem + 0.094vw, 0.875rem);
+      margin-block-end: 1.5rem;
+      font-weight: 300;
+    }
+    .social-links{
+      list-style: none;
+      padding-inline-start: 0;
+      inline-size: 100%;
+    }
+    .social-links li{
+      margin-block-end: 0.5rem;
+      font-size: clamp(0.875rem, 0.831rem + 0.19vw, 1rem);
+      margin-inline: 0.625rem;
+      margin-block-end: 0.75rem;
+    }
+    .social-links a{
+      display: block;
+      text-decoration: none;
+      color: var(--clr-white);
+      background-color: var(--clr-grey700);
+      padding: 0.7rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+    }
+    .social-links a:hover{
+      background-color: var(--clr-green);
+      color: var(--clr-grey800);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <div class="box">
+      <img src="assets/images/avatar-jessica.jpeg" alt="Jessica's profile picture" class="profile-img">
+      <h1 class="name">Jessica Randall</h1>
+      <p class="address">London, United Kingdom</p>
+      <p class="bio">"Front-end developer and avid reader."</p>
+      <ul class="social-links">
+        <li><a href="https://github.com/jessicarandall">GitHub</a></li>
+        <li><a href="https://www.frontendmentor.io/profile/jessicarandall">Frontend Mentor</a></li>
+        <li><a href="https://www.linkedin.com/in/jessicarandall">LinkedIn</a></li>
+        <li><a href="https://twitter.com/jessicarandall">Twitter</a></li>
+        <li><a href="https://www.instagram.com/jessicarandall">Instagram</a></li>
+      </ul>
+    </div>
+  </main>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/Arche">Arche</a>.
+  </footer>
+</body>
+</html>
